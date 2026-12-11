@@ -1,0 +1,7 @@
+# AI Study Assistant
+
+A simple AI Study Assistant built using Python.
+It uses the Gemini API to generate AI responses.
+Users can ask questions, explain topics and summarize text.
+It includes a menu system and error handling.
+This project was created for Hack Matrix 5.0 Week 8.
